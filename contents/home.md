@@ -4,9 +4,11 @@
 
 # Hi! I'm **Hanyu Liu** 👋
 
-I’ve always been fueled by a relentless passion for tackling complex, high-stakes challenges—a drive that has honored me with National Prizes in prestigious competitions like **CUMCM, RAICOM, and CPIPC**. 
+I'm a master's student at **Jiangnan University**, passionate about **Robotics and Embodied AI**. My enthusiasm for solving challenging problems has led me to win national awards in competitions including **CUMCM, RAICOM, and CPIPC**.
 
-Currently, my heart is set on **Robotics**. To me, this isn’t just a research field; it represents a lifelong calling to pioneer the future of intelligent systems. I'm always energized by new ideas and eager to connect with fellow innovators!
+My long-term goal is to build intelligent robots that can **learn from experience, adapt to changing environments, and perform complex tasks autonomously** in the real world.
+
+I'm always excited to explore new ideas, exchange perspectives, and collaborate with people who share a passion for robotics! 🚀
 
 #### Let's Connect!
 [![WeChat](https://img.shields.io/badge/WeChat-Henry%20liu-07C160?style=flat-square&logo=wechat&logoColor=white)](https://github.com/HenryLiukkk/Contact_Information/blob/master/my_wechat.jpg)
@@ -18,7 +20,7 @@ Currently, my heart is set on **Robotics**. To me, this isn’t just a research 
 M.E. in **Robotics**, 2024 — 2027 (Expected)
 
 #### Research Interests
-My research aims to empower robots with human-like intelligence and agility, focusing on:
-* **Teleoperation Platforms:** Exploring **unified and intuitive interfaces** to enable **effortless yet high-precision demonstration**, streamlining the path from human teaching to robotic mastery.
-* **Robot Learning:** Advancing **Imitation Learning** and **Reinforcement Learning** to achieve robust, human-like dexterity.
-* **Embodied AI & VLA Models:** Developing unified architectures for complex, **long-horizon** robotic tasks.
+My research lies at the intersection of **Embodied AI, Robot Learning, and Robotic Manipulation**, with the goal of enabling robots to perceive, learn, and act autonomously in real-world environments.
+* **Teleoperation Systems:** Intuitive human–robot interaction and scalable demonstration collection.
+* **Robot Learning:** Imitation learning, reinforcement learning, and vision-language-action (VLA) models for generalizable robotic manipulation.
+* **Embodied Agents:** Autonomous decision-making, long-horizon task execution, and closed-loop self-improvement through real-world interaction.
