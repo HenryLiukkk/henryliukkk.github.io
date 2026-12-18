@@ -8,7 +8,7 @@ I'm a master's student at **Jiangnan University**, passionate about **Robotics a
 
 My long-term goal is to build intelligent robots that can **learn from experience, adapt to changing environments, and perform complex tasks autonomously** in the real world.
 
-I'm always excited to explore new ideas, exchange perspectives, and collaborate with people who share a passion for robotics! 🚀
+I'm excited to explore new ideas, exchange perspectives, and collaborate with people who share a passion for robotics! 🚀
 
 #### Let's Connect!
 [![WeChat](https://img.shields.io/badge/WeChat-Henry%20liu-07C160?style=flat-square&logo=wechat&logoColor=white)](https://github.com/HenryLiukkk/Contact_Information/blob/master/my_wechat.jpg)
